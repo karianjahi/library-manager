@@ -3,3 +3,12 @@ A library manager: A small workshop courtesy of freecodecamp meant to practice h
 */
 
 const  library = [];
+
+library.push({
+    title: "Your Next Five Moves: Master the Art of Business Strategy",
+    author: "Patrick Bet-David and Greg Dinkin",
+    about: "A book on how to plan ahead",
+    pages: 320
+});
+
+console.log(library);
