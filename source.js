@@ -11,4 +11,11 @@ library.push({
     pages: 320
 });
 
+
+library.push({
+    title:	"Atomic Habits",
+    author:	"James Clear",
+    about:	"A practical book about discarding bad habits and building good ones",
+    pages:	320
+})
 console.log(library);
