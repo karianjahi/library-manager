@@ -88,3 +88,13 @@ console.log(getBooksByAuthor(library, "Arvid Kahl"));
 
 console.log("\nList of books by James Clear:\n");
 console.log(getBooksByAuthor(library, "James Clear"));
+
+
+// Get total number of pages for all the books using the 'reduce()` function
+console.log("\nTotal number of pages for all library books:\n");
+const getTotalPages = (catalog) => {
+    const pagesArray = catalog.map(book => book.pages);
+    return pagesArray.reduce((acc, curr) => acc + curr, 0);
+};
+
+console.log(getTotalPages(library));
