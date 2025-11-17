@@ -60,3 +60,7 @@ library.push({
 // How to display the book information in the console using `map()`
 
 console.log("Books in the Library:\n");
+
+const getBookInformation = (catalog) => {
+
+};
