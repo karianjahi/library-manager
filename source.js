@@ -83,4 +83,4 @@ const getBooksByAuthor = (catalog, author) => {
     return catalog.filter(book => book.author === author)
 }
 
-console.log(getBooksByAuthor(library, "Patrick Bet-David"));
+console.log(getBooksByAuthor(library, "Arvid Kahl"));
