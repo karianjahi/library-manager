@@ -80,5 +80,7 @@ console.log(getBookSummaries(library));
 console.log("\nList of books by Arvid Kahl:\n");
 
 const getBooksByAuthor = (catalog, author) => {
-    
+    return catalog.filter(book => book.author === author)
 }
+
+console.log(getBooksByAuthor(library, "Patrick Bet-David"));
