@@ -76,4 +76,5 @@ const getBookSummaries = (catalog) => {
 
 console.log(getBookSummaries(library));
 
-
+// Display books by author
+console.log("\nList of books by Arvid Kahl:\n");
