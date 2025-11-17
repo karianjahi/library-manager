@@ -87,3 +87,4 @@ console.log(getBooksByAuthor(library, "Arvid Kahl"));
 
 
 console.log("\nList of books by James Clear:\n");
+console.log(getBooksByAuthor(library, "James Clear"));
