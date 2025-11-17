@@ -58,30 +58,32 @@ library.push({
 ## 🧠 Higher-Order Functions in Action
 
 ### 🗂️ List all book titles & authors (`map`)
-
+```javaScript
 const getBookInformation = (catalog) => {
   return catalog.map(book => `${book.title} by ${book.author}`).join("\n")
 };
-
+```
 ### 📘 Get summaries of all books (`map`)
-
+```javaScript
 const getBookSummaries = (catalog) => {
   return catalog.map(book => book.about).join("\n")
 };
+```
 
 ### 👤 Filter books by author (`filter`)
-
+```javaScript
 const getBooksByAuthor = (catalog, author) => {
   return catalog.filter(book => book.author === author);
 };
+```
 
 ### 📊 Calculate total number of pages (`reduce`)
-
+```javaScript
 const getTotalPages = (catalog) => {
   const pagesArray = catalog.map(book => book.pages);
   return pagesArray.reduce((acc, curr) => acc + curr, 0);
 };
-
+```
 ---
 
 ## 🧪 Console Output Examples
@@ -98,17 +100,21 @@ When you run `source.js`, you’ll see:
 ## ▶️ How to Run
 
 1. Clone the repo:
-
+```bash
 git clone https://github.com/karianjahi/library-manager.git
+```
 
 2. Navigate into the project:
 
+```bash
 cd library-manager
+```
 
 3. Run the script with Node:
 
+```bash
 node source.js
-
+```
 ---
 
 ## 🙌 Purpose of This Repository
