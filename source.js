@@ -84,3 +84,6 @@ const getBooksByAuthor = (catalog, author) => {
 }
 
 console.log(getBooksByAuthor(library, "Arvid Kahl"));
+
+
+console.log("\nList of books by James Clear:\n");
