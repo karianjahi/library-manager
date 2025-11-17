@@ -62,7 +62,7 @@ library.push({
 console.log("Books in the Library:\n");
 
 const getBookInformation = (catalog) => {
-    return catalog.map(book => book.title)
+    catalog.map(book => `${book.title} by ${book.author}`)
 };
 
 console.log(getBookInformation(library))
