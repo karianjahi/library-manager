@@ -78,3 +78,7 @@ console.log(getBookSummaries(library));
 
 // Display books by author using the filter() higher order function
 console.log("\nList of books by Arvid Kahl:\n");
+
+const getBooksByAuthor = (catalog, author) => {
+    
+}
