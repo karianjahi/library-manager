@@ -65,4 +65,15 @@ const getBookInformation = (catalog) => {
     return catalog.map(book => `${book.title} by ${book.author}`).join("\n")
 };
 
+console.log(getBookInformation(library))
+
+// Get book summaries
 console.log("\nList of book summaries:\n");
+
+const getBookSummaries = (catalog) => {
+    return catalog.map(book => book.about).join("\n")
+};
+
+console.log(getBookSummaries(library));
+
+
